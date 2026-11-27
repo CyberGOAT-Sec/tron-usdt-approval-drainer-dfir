@@ -15,7 +15,7 @@ On-chain forensic analysis confirmed that the victim's private key / seed phrase
 * **Loss Amount:** `19,190.294396 USDT`
 * **Consolidated Sink Balance:** `22,667.31934 USDT` (multi-victim pool)
 * **Attack Vector:** Malicious `Approve` / Smart Contract Allowance Exploitation (`Verify20`)
-* **Analyst:** Ilya Smirnov ([CyberGOAT-Sec](https://github.com/CyberGOAT-Sec))
+* **Analyst:** ([CyberGOAT-Sec](https://github.com/CyberGOAT-Sec))
 
 ---
 
